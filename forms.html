@@ -26,13 +26,40 @@
             <h2>Login</h2>
             <div>
                 <label for="user-id">User Id:</label>
-                <input type="text" id="user-id" name="user_id">
+                <input type="text" id="user-id" name="user_id" placeholder="Enter User Id">
             </div>
             <div>
                 <label for="password">Password:</label>
-                <input type="password" id="password" name="password">
+                <input type="password" id="password" name="password" placeholder="Enter password">
             </div>
-            <button type="submit">Submit</button>
+            
+<!--for choosing a single option-->
+            <p>Enter the Ticket class</p>
+            <label for="economy">Economy:</label>
+            <input type="radio" id="economy" name="ticket">
+            <br/>
+            
+            <label for="premium">Premium:</label>
+            <input type="radio" id="premium" name="ticket">
+            <br/>
+            
+            <label for="business">Business:</label>
+            <input type="radio" id="business" name="ticket">
+            <br/>
+<!--for choosing multiple options-->
+            <p>Enter your seat preference</p>
+            <label for="Large">Large:</label>
+            <input type="checkbox" id="Large" name="ticket">
+            <br/>
+            
+            <label for="XXL">XXL:</label>
+            <input type="checkbox" id="XXL" name="ticket">
+            <br/>
+            
+            <label for="XL">XL:</label>
+            <input type="checkbox" id="XL" name="ticket">
+            <br/>          
+            <button type="submit">Submit</button><br/>
         </form>
     </body>
 </html>
