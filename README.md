@@ -8,13 +8,13 @@ It contains practice exercises, coding experiments, notes, and mini-projects.
 ## 📚 Learning Progress
 
 ### HTML
-- [ ] Introduction to HTML
-- [ ] Basic HTML Structure
-- [ ] Headings and Paragraphs
-- [ ] Links and Images
-- [ ] Lists
-- [ ] Tables
-- [ ] Forms
+- [x] Introduction to HTML
+- [x] Basic HTML Structure
+- [x] Headings and Paragraphs
+- [x] Links and Images
+- [x] Lists
+- [x] Tables
+- [x] Forms
 
 ### CSS
 - [ ] Introduction to CSS
