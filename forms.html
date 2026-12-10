@@ -1,26 +1,32 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title> learning forms in html</title>
-        <style>
-            body{
-                font-family: Arial,sans-serif;
-                margin:40px;
-            }
-            div{
-                margin-bottom:12px;
-            }
-            label{
-                display: inline-block;
-                width:90px;
-            }
-            button{
-                margin-top: 8px;
-                padding: 6px 14px;
-                cursor: pointer;
-            }
-        </style>
-    </head>
+    <title>Learning Forms in HTML</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+
+        div {
+            margin-bottom: 12px;
+        }
+
+        label {
+            display: inline-block;
+            width: 90px;
+        }
+
+        button {
+            margin-top: 8px;
+            padding: 6px 14px;
+            cursor: pointer;
+        }
+    </style>
+
+    <link rel="stylesheet" href="file.css">
+</head>
     <body>
         <form>
             <h2>Login</h2>
@@ -49,15 +55,15 @@
 <!--for choosing multiple options-->
             <p>Enter your seat preference</p>
             <label for="Large">Large:</label>
-            <input type="checkbox" id="Large" name="ticket">
+            <input type="checkbox" id="Large" name="seat">
             <br/>
             
             <label for="XXL">XXL:</label>
-            <input type="checkbox" id="XXL" name="ticket">
+            <input type="checkbox" id="XXL" name="seat">
             <br/>
             
             <label for="XL">XL:</label>
-            <input type="checkbox" id="XL" name="ticket">
+            <input type="checkbox" id="XL" name="seat">
             <br/>          
             <button type="submit">Submit</button><br/>
         </form>
