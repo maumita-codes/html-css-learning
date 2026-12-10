@@ -61,5 +61,19 @@
             <br/>          
             <button type="submit">Submit</button><br/>
         </form>
+
+        <form action="/search" method="GET">
+  <label for="topic">Topic:</label>
+  <input type="text" id="topic" name="q" value="html forms">
+
+  <label for="level">Level:</label>
+  <select id="level" name="level">
+    <option value="beginner" selected>Beginner</option>
+    <option value="intermediate">Intermediate</option>
+  </select>
+
+  <button type="submit">Search</button>
+</form>
+
     </body>
 </html>
